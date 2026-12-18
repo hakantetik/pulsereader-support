@@ -1,8 +1,8 @@
 ---
-title: PulseReader Privacy Policy
+title: PulseScreen Privacy Policy
 ---
 
-# PulseReader Privacy Policy
+# PulseScreen Privacy Policy
 
 [English](#english) | [Türkçe](#türkçe) | [Support / Destek](index.html)
 
@@ -10,7 +10,7 @@ title: PulseReader Privacy Policy
 
 **Effective date: 18 December 2026**
 
-PulseReader ("the app") is developed by Hakan Tetik. In short: **the app does not collect any data, and the developer receives none.**
+PulseScreen ("the app") is developed by Hakan Tetik. In short: **the app does not collect any data, and the developer receives none.**
 
 ### Data the app uses
 
@@ -32,7 +32,7 @@ Settings > Send feedback prepares an email in your own mail app. Nothing is sent
 
 ### Exporting and deleting your data
 
-You can export a session as CSV and share it where you choose. To delete your data, delete sessions in the app, or delete the app. If iCloud sync was on, you can remove the app's iCloud data in iPhone Settings > your name > iCloud > Manage Account Storage > PulseReader.
+You can export a session as CSV and share it where you choose. To delete your data, delete sessions in the app, or delete the app. If iCloud sync was on, you can remove the app's iCloud data in iPhone Settings > your name > iCloud > Manage Account Storage > PulseScreen.
 
 ### Children
 
@@ -40,7 +40,7 @@ The app is not directed at children and does not knowingly collect personal info
 
 ### Not a medical device
 
-PulseReader is not a medical device and does not provide diagnosis, treatment or medical advice. Calories are estimates.
+PulseScreen is not a medical device and does not provide diagnosis, treatment or medical advice. Calories are estimates.
 
 ### Changes
 
@@ -56,7 +56,7 @@ hakantetik@gmail.com
 
 **Yürürlük tarihi: 18 Aralık 2026**
 
-PulseReader ("uygulama") Hakan Tetik tarafından geliştirilmiştir. Kısaca: **uygulama hiçbir veri toplamaz, geliştirici hiçbir veri almaz.**
+PulseScreen ("uygulama") Hakan Tetik tarafından geliştirilmiştir. Kısaca: **uygulama hiçbir veri toplamaz, geliştirici hiçbir veri almaz.**
 
 ### Uygulamanın kullandığı veriler
 
@@ -78,7 +78,7 @@ Ayarlar > Geri bildirim gönder, kendi e-posta uygulamanızda hazır bir e-posta
 
 ### Verilerinizi dışa aktarma ve silme
 
-Bir oturumu CSV olarak dışa aktarıp istediğiniz yerle paylaşabilirsiniz. Verilerinizi silmek için uygulamada oturumları silin ya da uygulamayı kaldırın. iCloud eşitleme açıksa uygulamanın iCloud verisini iPhone Ayarlar > adınız > iCloud > Hesap Depolamasını Yönet > PulseReader'dan kaldırabilirsiniz.
+Bir oturumu CSV olarak dışa aktarıp istediğiniz yerle paylaşabilirsiniz. Verilerinizi silmek için uygulamada oturumları silin ya da uygulamayı kaldırın. iCloud eşitleme açıksa uygulamanın iCloud verisini iPhone Ayarlar > adınız > iCloud > Hesap Depolamasını Yönet > PulseScreen'dan kaldırabilirsiniz.
 
 ### Çocuklar
 
@@ -86,7 +86,7 @@ Uygulama çocuklara yönelik değildir ve çocuklar dahil hiç kimseden bilerek 
 
 ### Tıbbi cihaz değildir
 
-PulseReader tıbbi cihaz değildir; tanı, tedavi veya tıbbi tavsiye sunmaz. Kaloriler tahmindir.
+PulseScreen tıbbi cihaz değildir; tanı, tedavi veya tıbbi tavsiye sunmaz. Kaloriler tahmindir.
 
 ### Değişiklikler
 
