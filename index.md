@@ -111,3 +111,9 @@ Hayır, PulseReader Apple Sağlık'ı kullanmaz.
 Soru, hata bildirimi, öneri: **hakantetik@gmail.com**. Uygulamada Ayarlar > Geri bildirim gönder ile hazır bir e-posta da oluşturabilirsiniz (cihaz bilgisi ve son oturum CSV'si isteğe bağlıdır, göndermeden önce görürsünüz).
 
 Gizlilik: [Gizlilik Politikası](privacy.html)
+
+---
+
+<small>Garmin, fēnix, epix, Enduro, quatix, tactix, MARQ, Descent, Forerunner, Instinct, Venu, vívoactive, Approach, D2 and HRM-Pro are trademarks of Garmin Ltd. or its subsidiaries. Polar and Wahoo TICKR are trademarks of their respective owners. PulseReader is an independent app and is not affiliated with or endorsed by these companies.</small>
+
+<small>Garmin, fēnix, epix, Enduro, quatix, tactix, MARQ, Descent, Forerunner, Instinct, Venu, vívoactive, Approach, D2 ve HRM-Pro, Garmin Ltd. veya bağlı şirketlerinin ticari markalarıdır. Polar ve Wahoo TICKR, ilgili sahiplerinin ticari markalarıdır. PulseReader bağımsız bir uygulamadır; bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</small>
