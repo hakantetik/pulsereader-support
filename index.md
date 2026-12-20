@@ -12,7 +12,7 @@ title: PulseScreen Support
 
 PulseScreen is an iPhone app that shows your live heart rate. It reads the heart rate from a Garmin watch with **Broadcast Heart Rate** turned on, or from any standard Bluetooth heart rate strap (Bluetooth Low Energy Heart Rate Service).
 
-It shows 5 heart rate zones in Garmin-style colors, a live chart, min / average / max, estimated active calories, and keeps a history of your sessions with notes. You can export a session as a CSV file for Excel, and sync your history through your own iCloud. The app is available in English, Türkçe, Español, Deutsch, Français and 简体中文. There is no account, no ads and no tracking, and the app is free.
+It shows 5 heart rate zones in Garmin-style colors, a live chart, min / average / max, estimated active calories, and keeps a history of your sessions with notes. You can export a session as a CSV file for Excel, and sync your history through your own iCloud. The app is available in English, Türkçe, Español, Deutsch, Français, Italiano and 简体中文. There is no account, no ads and no tracking, and the app is free.
 
 PulseScreen is an independent app, not affiliated with or endorsed by Garmin. It is not a medical device.
 
@@ -47,7 +47,7 @@ Your session history syncs between your devices signed in to the same Apple ID, 
 Open a session in History and use the export (share) button. The file uses semicolons as separators and UTF-8 with a byte order mark, so Excel opens it directly.
 
 **Which language is used?**
-By default your device language if it is supported (English, Türkçe, Español, Deutsch, Français, 简体中文), otherwise English. You can change it in Settings > Language; it applies the next time you open the app.
+By default your device language if it is supported (English, Türkçe, Español, Deutsch, Français, Italiano, 简体中文), otherwise English. You can change it in Settings > Language; it applies the next time you open the app.
 
 **Does it work with Apple Health?**
 No, PulseScreen does not use Apple Health.
@@ -66,7 +66,7 @@ Privacy: [Privacy Policy](privacy.html)
 
 PulseScreen, canlı nabzınızı gösteren bir iPhone uygulamasıdır. Nabzı, **Nabzı Yayınla** özelliği açık bir Garmin saatten ya da standart bir Bluetooth nabız bandından (Bluetooth Low Energy Heart Rate Service) okur.
 
-Garmin tarzı renklerle 5 nabız bölgesi, canlı grafik, min / ortalama / maks, tahmini aktif kalori gösterir; oturumlarınızı notlarla birlikte geçmişte saklar. Oturumu Excel için CSV olarak dışa aktarabilir, geçmişinizi kendi iCloud'unuz üzerinden eşitleyebilirsiniz. Uygulama English, Türkçe, Español, Deutsch, Français ve 简体中文 dillerindedir. Hesap, reklam ve izleme yoktur; uygulama ücretsizdir.
+Garmin tarzı renklerle 5 nabız bölgesi, canlı grafik, min / ortalama / maks, tahmini aktif kalori gösterir; oturumlarınızı notlarla birlikte geçmişte saklar. Oturumu Excel için CSV olarak dışa aktarabilir, geçmişinizi kendi iCloud'unuz üzerinden eşitleyebilirsiniz. Uygulama English, Türkçe, Español, Deutsch, Français, Italiano ve 简体中文 dillerindedir. Hesap, reklam ve izleme yoktur; uygulama ücretsizdir.
 
 PulseScreen bağımsız bir uygulamadır; Garmin ile bağlantılı değildir, Garmin tarafından onaylanmamıştır. Tıbbi cihaz değildir.
 
