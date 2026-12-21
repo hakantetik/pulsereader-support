@@ -21,7 +21,7 @@ PulseScreen is an independent app, not affiliated with or endorsed by Garmin. It
 1. On your watch, turn on Broadcast Heart Rate (the app has a step-by-step Help screen for your watch model), or put on a Bluetooth heart rate strap.
 2. Open PulseScreen and allow Bluetooth access when asked.
 3. Tap your device in the list. Your heart rate, zone and estimated calories update live.
-4. Tap **End** to save the session to History. Add an optional note, and export a CSV from the session if you wish.
+4. Tap **Pause** to take a break and **Resume** to go on; total and active time are shown separately. Tap **End** to save the session to History. Add an optional note, and export a CSV from the session if you wish.
 5. In **Settings**, enter your birth year, sex and resting heart rate, choose the max heart rate formula and zone method, and enter your weight (required for calories; VO₂max is optional).
 
 ### FAQ
@@ -38,10 +38,13 @@ The watch or strap sends a value only when it has skin contact. With no contact,
 RMSSD is shown only if your device sends beat-to-beat (RR) intervals. Many watches broadcast only the heart rate, so no value is shown rather than a made-up one.
 
 **Are the calories exact?**
-No. They are estimates based on the Keytel et al. (2005) formula using heart rate, weight, age and sex (VO₂max if you enter it). Calories are not counted below Zone 1 heart rate. Treat them as a rough guide.
+No, they are estimates of active calories; resting energy is not included. If you enter your VO₂max, the estimate uses your heart rate reserve (resting and max heart rate; Swain & Leutholtz, 1997) and your weight. Without VO₂max it uses the Keytel et al. (2005) formula (heart rate, weight, age and sex) minus resting energy. Calories are not counted below Zone 1 heart rate. Treat them as a rough guide.
+
+**Why are my calories lower since version 1.1?**
+Earlier versions included the energy you would burn at rest. From 1.1 on, only active calories are shown, so the same workout gives a lower, more realistic number. Sessions already in History keep their old values.
 
 **How does iCloud sync work? Can I turn it off?**
-Your session history syncs between your devices signed in to the same Apple ID, using your own private iCloud storage. The developer cannot see it. You can turn sync off in Settings > Sync (the change applies the next time you open the app). With sync off, history stays only on that device.
+Your session history and your settings (such as age, weight, VO₂max and zones) sync between your devices signed in to the same Apple ID, using your own private iCloud storage. The developer cannot see it. You can turn sync off in Settings > Sync (the change applies the next time you open the app). With sync off, history and settings stay only on that device.
 
 **How do I export a CSV for Excel?**
 Open a session in History and use the export (share) button. The file uses semicolons as separators and UTF-8 with a byte order mark, so Excel opens it directly.
@@ -75,7 +78,7 @@ PulseScreen bağımsız bir uygulamadır; Garmin ile bağlantılı değildir, Ga
 1. Saatinizde Nabzı Yayınla'yı açın (uygulamada saat modelinize göre adım adım Yardım ekranı vardır) ya da bir Bluetooth nabız bandı takın.
 2. PulseScreen'ı açın, istenince Bluetooth iznini verin.
 3. Listeden cihazınıza dokunun. Nabzınız, bölgeniz ve tahmini kalori canlı güncellenir.
-4. Oturumu Geçmiş'e kaydetmek için **Sonlandır**'a dokunun. İsterseniz not ekleyin; oturumdan CSV dışa aktarabilirsiniz.
+4. Ara vermek için **Duraklat**'a, sürdürmek için **Devam et**'e dokunun; toplam ve aktif süre ayrı gösterilir. Oturumu Geçmiş'e kaydetmek için **Sonlandır**'a dokunun. İsterseniz not ekleyin; oturumdan CSV dışa aktarabilirsiniz.
 5. **Ayarlar**'da doğum yılı, cinsiyet ve dinlenme nabzını girin, maks nabız formülünü ve bölge yöntemini seçin; kilonuzu girin (kalori için gerekli; VO₂maks isteğe bağlı).
 
 ### Sık sorulan sorular
@@ -92,10 +95,13 @@ Saat veya bant yalnızca cilt teması varken değer gönderir. Temas yoksa ya da
 RMSSD yalnızca cihazınız atımlar arası (RR) aralık gönderiyorsa gösterilir. Birçok saat yalnızca nabzı yayınlar; uydurma değer göstermek yerine hiçbir şey gösterilmez.
 
 **Kaloriler kesin mi?**
-Hayır. Keytel ve ark. (2005) formülüyle nabız, kilo, yaş ve cinsiyete (girdiyseniz VO₂maks) dayanan tahminlerdir. Bölge 1 nabzının altında kalori sayılmaz. Yaklaşık bir gösterge olarak düşünün.
+Hayır, bunlar aktif kalori tahminidir; dinlenme enerjisi dahil değildir. VO₂maks girdiyseniz tahmin, nabız rezervinize (dinlenme ve maks nabız; Swain ve Leutholtz, 1997) ve kilonuza dayanır. Girmediyseniz Keytel ve ark. (2005) formülünden (nabız, kilo, yaş ve cinsiyet) dinlenme enerjisi çıkarılır. Bölge 1 nabzının altında kalori sayılmaz. Yaklaşık bir gösterge olarak düşünün.
+
+**1.1 sürümünden beri kalorim neden daha düşük?**
+Önceki sürümler dinlenirken de harcayacağınız enerjiyi içeriyordu. 1.1'den itibaren yalnızca aktif kalori gösterilir; aynı antrenmanda daha düşük, daha gerçekçi bir değer görürsünüz. Geçmişteki eski oturumların değerleri değişmez.
 
 **iCloud eşitleme nasıl çalışır? Kapatabilir miyim?**
-Oturum geçmişiniz, aynı Apple Kimliği ile oturum açmış cihazlarınız arasında kendi özel iCloud alanınızla eşitlenir. Geliştirici göremez. Ayarlar > Eşitleme'den kapatabilirsiniz (değişiklik uygulamayı bir sonraki açışınızda geçerli olur). Kapalıyken geçmiş yalnızca o cihazda kalır.
+Oturum geçmişiniz ve ayarlarınız (yaş, kilo, VO₂maks, bölgeler gibi), aynı Apple Kimliği ile oturum açmış cihazlarınız arasında kendi özel iCloud alanınızla eşitlenir. Geliştirici göremez. Ayarlar > Eşitleme'den kapatabilirsiniz (değişiklik uygulamayı bir sonraki açışınızda geçerli olur). Kapalıyken geçmiş ve ayarlar yalnızca o cihazda kalır.
 
 **Excel için CSV'yi nasıl alırım?**
 Geçmiş'te bir oturumu açın ve dışa aktar (paylaş) düğmesini kullanın. Dosya noktalı virgülle ayrılmış, UTF-8 BOM'ludur; Excel doğrudan açar.
