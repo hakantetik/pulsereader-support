@@ -4,7 +4,7 @@ title: PulseScreen Support
 
 # PulseScreen Support
 
-[English](#english) | [Türkçe](#türkçe) | [Privacy Policy / Gizlilik Politikası](privacy.html)
+[English](#english) | [Türkçe](#türkçe) | [Privacy Policy / Gizlilik Politikası](privacy.html) | [Version History / Sürüm Geçmişi](versions.html)
 
 ## English
 
