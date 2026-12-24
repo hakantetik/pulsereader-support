@@ -10,7 +10,7 @@ title: PulseScreen Support
 
 ### What is PulseScreen?
 
-PulseScreen is an iPhone app that shows your live heart rate. It reads the heart rate from a Garmin watch with **Broadcast Heart Rate** turned on, or from any standard Bluetooth heart rate strap (Bluetooth Low Energy Heart Rate Service).
+PulseScreen is an iPhone and iPad app that shows your live heart rate. It reads the heart rate from a Garmin watch with **Broadcast Heart Rate** turned on, or from any standard Bluetooth heart rate strap (Bluetooth Low Energy Heart Rate Service).
 
 It shows 5 heart rate zones in Garmin-style colors, a live chart, min / average / max, estimated active calories, and keeps a history of your sessions with notes. You can export a session as a CSV file for Excel, and sync your history through your own iCloud. The app is available in English, Türkçe, Español, Deutsch, Français, Italiano and 简体中文. There is no account, no ads and no tracking, and the app is free.
 
@@ -28,8 +28,8 @@ PulseScreen is an independent app, not affiliated with or endorsed by Garmin. It
 
 **The app cannot find my watch.**
 - Make sure Broadcast Heart Rate is turned on and shows as active on the watch. The menu name depends on the model and language (usually Health & Wellness > Wrist Heart Rate > Broadcast Heart Rate). The Help screen in the app lists the steps.
-- Allow Bluetooth for PulseScreen in iPhone Settings > Privacy & Security > Bluetooth.
-- A watch that is already connected to the Garmin Connect app can stay connected to it; PulseScreen also asks the iPhone for connected heart rate devices. If it still does not show up, turn Broadcast Heart Rate off and on again, then restart the scan in the app.
+- Allow Bluetooth for PulseScreen in Settings > Privacy & Security > Bluetooth.
+- A watch that is already connected to the Garmin Connect app can stay connected to it; PulseScreen also asks your iPhone or iPad for connected heart rate devices. If it still does not show up, turn Broadcast Heart Rate off and on again, then restart the scan in the app.
 
 **It says there is no contact / the heart rate shows nothing.**
 The watch or strap sends a value only when it has skin contact. With no contact, or a heart rate of 0, no sample is recorded. Tighten the watch above the wrist bone, moisten the strap electrodes, and make sure the sensor is not paused.
@@ -67,7 +67,7 @@ Privacy: [Privacy Policy](privacy.html)
 
 ### PulseScreen nedir?
 
-PulseScreen, canlı nabzınızı gösteren bir iPhone uygulamasıdır. Nabzı, **Nabzı Yayınla** özelliği açık bir Garmin saatten ya da standart bir Bluetooth nabız bandından (Bluetooth Low Energy Heart Rate Service) okur.
+PulseScreen, canlı nabzınızı gösteren bir iPhone ve iPad uygulamasıdır. Nabzı, **Nabzı Yayınla** özelliği açık bir Garmin saatten ya da standart bir Bluetooth nabız bandından (Bluetooth Low Energy Heart Rate Service) okur.
 
 Garmin tarzı renklerle 5 nabız bölgesi, canlı grafik, min / ortalama / maks, tahmini aktif kalori gösterir; oturumlarınızı notlarla birlikte geçmişte saklar. Oturumu Excel için CSV olarak dışa aktarabilir, geçmişinizi kendi iCloud'unuz üzerinden eşitleyebilirsiniz. Uygulama English, Türkçe, Español, Deutsch, Français, Italiano ve 简体中文 dillerindedir. Hesap, reklam ve izleme yoktur; uygulama ücretsizdir.
 
@@ -85,8 +85,8 @@ PulseScreen bağımsız bir uygulamadır; Garmin ile bağlantılı değildir, Ga
 
 **Uygulama saatimi bulamıyor.**
 - Saatte Nabzı Yayınla'nın açık ve etkin olduğundan emin olun. Menü adı model ve dile göre değişir; uygulamadaki Yardım ekranı adımları gösterir.
-- iPhone Ayarlar > Gizlilik ve Güvenlik > Bluetooth'ta PulseScreen'a izin verin.
-- Garmin Connect uygulamasına bağlı bir saat ona bağlı kalabilir; PulseScreen telefona zaten bağlı nabız cihazlarını da sorgular. Yine de görünmezse Nabzı Yayınla'yı kapatıp açın ve uygulamada taramayı yeniden başlatın.
+- Ayarlar > Gizlilik ve Güvenlik > Bluetooth'ta PulseScreen'a izin verin.
+- Garmin Connect uygulamasına bağlı bir saat ona bağlı kalabilir; PulseScreen iPhone veya iPad'inize zaten bağlı nabız cihazlarını da sorgular. Yine de görünmezse Nabzı Yayınla'yı kapatıp açın ve uygulamada taramayı yeniden başlatın.
 
 **Temas yok diyor / nabız görünmüyor.**
 Saat veya bant yalnızca cilt teması varken değer gönderir. Temas yoksa ya da nabız 0 ise örnek kaydedilmez. Saati bilek kemiğinin üstünde sıkın, bant elektrotlarını nemlendirin, sensörün duraklatılmadığından emin olun.

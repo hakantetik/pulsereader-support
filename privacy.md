@@ -32,7 +32,7 @@ Settings > Send feedback prepares an email in your own mail app. Nothing is sent
 
 ### Exporting and deleting your data
 
-You can export a session as CSV and share it where you choose. To delete your data, delete sessions in the app, or delete the app. If iCloud sync was on, you can remove the app's iCloud data in iPhone Settings > your name > iCloud > Manage Account Storage > PulseScreen.
+You can export a session as CSV and share it where you choose. To delete your data, delete sessions in the app, or delete the app. If iCloud sync was on, you can remove the app's iCloud data in Settings > your name > iCloud > Manage Account Storage > PulseScreen.
 
 ### Children
 
@@ -78,7 +78,7 @@ Ayarlar > Geri bildirim gönder, kendi e-posta uygulamanızda hazır bir e-posta
 
 ### Verilerinizi dışa aktarma ve silme
 
-Bir oturumu CSV olarak dışa aktarıp istediğiniz yerle paylaşabilirsiniz. Verilerinizi silmek için uygulamada oturumları silin ya da uygulamayı kaldırın. iCloud eşitleme açıksa uygulamanın iCloud verisini iPhone Ayarlar > adınız > iCloud > Hesap Depolamasını Yönet > PulseScreen'dan kaldırabilirsiniz.
+Bir oturumu CSV olarak dışa aktarıp istediğiniz yerle paylaşabilirsiniz. Verilerinizi silmek için uygulamada oturumları silin ya da uygulamayı kaldırın. iCloud eşitleme açıksa uygulamanın iCloud verisini Ayarlar > adınız > iCloud > Hesap Depolamasını Yönet > PulseScreen'dan kaldırabilirsiniz.
 
 ### Çocuklar
 

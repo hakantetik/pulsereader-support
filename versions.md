@@ -8,6 +8,22 @@ title: PulseScreen Version History
 
 ## English
 
+### 1.2 (24 December 2026)
+
+**New**
+- PulseScreen now runs on iPad, with a layout made for the larger screen.
+- Landscape view: heart rate, chart and zones fit side by side, and the cards slide into place when you rotate the device.
+- The zone bar shows where your heart rate is within the current zone and moves as it changes.
+
+**Improved**
+- "Forget this device" is also available while the app is waiting for a connection.
+
+**Fixed**
+- The screen could turn off during a session if the app had reconnected in the background.
+- When Bluetooth was turned off, the app could show that it was waiting for the device instead of telling you Bluetooth is off.
+- After switching devices, the previous device's RMSSD could stay on screen.
+- Some text on the calorie card was hard to read in dark mode, and the Help title was cut off in some languages.
+
 ### 1.1.1 (22 December 2026)
 
 **Fixed**
@@ -47,6 +63,22 @@ First release: live heart rate, 5 zones, estimated calories, Live Activity, sess
 ---
 
 ## Türkçe
+
+### 1.2 (24 Aralık 2026)
+
+**Yeni**
+- PulseScreen artık iPad'de de çalışıyor; büyük ekrana özel bir düzeni var.
+- Yatay görünüm: nabız, grafik ve bölgeler yan yana sığar; cihazı döndürünce kartlar yeni yerlerine kayar.
+- Bölge çubuğu, nabzınızın bulunduğunuz bölgenin neresinde olduğunu gösterir ve nabzınızla birlikte hareket eder.
+
+**İyileştirildi**
+- "Bu cihazı unut" artık bağlantı beklenirken de kullanılabiliyor.
+
+**Düzeltildi**
+- Uygulama arka planda yeniden bağlandıysa oturum sırasında ekran kapanabiliyordu.
+- Bluetooth kapatılınca uygulama, Bluetooth'un kapalı olduğunu söylemek yerine cihazı bekliyor görünebiliyordu.
+- Cihaz değiştirince önceki cihazın RMSSD değeri ekranda kalabiliyordu.
+- Kalori kartındaki bir yazı koyu modda zor okunuyordu, Yardım başlığı da bazı dillerde kesiliyordu.
 
 ### 1.1.1 (22 Aralık 2026)
 
