@@ -8,6 +8,16 @@ title: PulseScreen Version History
 
 ## English
 
+### 1.3 (25 December 2026)
+
+**New**
+- Calendar view in History. Switch between List and Calendar at the top, and tap a day to see all of its sessions.
+- Days with a session are marked with the color of the heart rate zone you spent the most time in. You can turn the marks off in Settings.
+- About page in Settings, with the app version and a link to the support page.
+
+**Improved**
+- If a session can't be deleted or a note can't be saved, the app now tells you, and your text is kept.
+
 ### 1.2 (24 December 2026)
 
 **New**
@@ -63,6 +73,16 @@ First release: live heart rate, 5 zones, estimated calories, Live Activity, sess
 ---
 
 ## Türkçe
+
+### 1.3 (25 Aralık 2026)
+
+**Yeni**
+- Geçmiş'te takvim görünümü. Üstten Liste ile Takvim arasında geçiş yapabilir, bir güne dokununca o günün bütün oturumlarını görebilirsiniz.
+- Oturum olan günler, en çok süre geçirdiğiniz nabız bölgesinin rengiyle işaretlenir. İşaretleri Ayarlar'dan kapatabilirsiniz.
+- Ayarlar'da Hakkında sayfası; uygulama sürümü ve destek sayfası bağlantısı burada.
+
+**İyileştirildi**
+- Bir oturum silinemezse ya da not kaydedilemezse uygulama artık bunu bildiriyor ve yazdığınız metin kaybolmuyor.
 
 ### 1.2 (24 Aralık 2026)
 
